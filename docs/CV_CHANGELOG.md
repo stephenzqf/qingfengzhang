@@ -1,5 +1,15 @@
 # CV Changelog — Qingfeng Zhang
 
+## 2026-12-07 (incremental, `CV/latex/cv.tex`)
+
+- Added a co-authored editorial to the published records: Xia J, Song J, Zhang Q. (2026). Beyond city boundaries: Coupled city–basin simulators for future water security and sustainable development. *Geography and Sustainability*, 7(6), 100568. doi:10.1016/j.geosus.2026.100568.
+- The publisher lists the item as an **Editorial** (ScienceDirect issue listing; OpenAlex `type=editorial`), so it appears under its own `Editorial` subhead instead of `Peer-reviewed Publications`.
+- Title, author order, year, volume/issue, article number and DOI cross-checked against Crossref, Unpaywall and Semantic Scholar. The ScienceDirect article page was CAPTCHA-blocked, so no corresponding-author asterisk was added.
+- Kept the two-page layout: section/entry spacing tightened slightly and the UrbanNowCast subproject description condensed by one line; no research claims were changed.
+- PDF (`B1B3D2D2DD5BB21108A39523A706C6442D9D0F2FD719C577B03F9C96C670145D`) is byte-identical in `CV/latex/_build/`, `CV/current/` and `Website/`; 2 pages A4.
+- DOCX regenerated (2 pages in Word); website gained a separate `Editorial` card (DOI + ScienceDirect) between `Published` and `Manuscripts Under Review`, footer date set to 7 December 2026.
+- Pre-update state archived at `CV/archive/2026-11-28_final/` (PDF `A82BC561…810128`).
+
 ## 2026-11-28 (final, `CV/latex/cv.tex`)
 
 - Consolidated to a single authoritative source `CV/latex/cv.tex`; archived all earlier versions under `CV/archive/`.

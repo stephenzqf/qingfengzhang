@@ -43,11 +43,11 @@
 \titleformat{\section}
     {\fontsize{13pt}{15pt}\selectfont\bfseries\color{sectioncolor}}
     {}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\section}{0pt}{8.5pt}{3.5pt}
 
 % === Lists ===
-\setlist[itemize]{label={\color{graytext}\textbullet},leftmargin=13pt,labelsep=4pt,topsep=1pt,itemsep=4pt,parsep=0pt}
-\setlist[enumerate]{leftmargin=17pt,labelsep=5pt,topsep=1pt,itemsep=4.5pt,parsep=0pt,align=left}
+\setlist[itemize]{label={\color{graytext}\textbullet},leftmargin=13pt,labelsep=4pt,topsep=1pt,itemsep=3.5pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=17pt,labelsep=5pt,topsep=1pt,itemsep=3.8pt,parsep=0pt,align=left}
 
 % === Page style ===
 \pagestyle{fancy}
@@ -63,7 +63,7 @@
 
 % === Helpers ===
 \newcommand{\pubdoi}[1]{\allowbreak\mbox{doi:\href{https://doi.org/#1}{\nolinkurl{#1}}}}
-\newcommand{\project}[2]{\vspace{4.5pt}\noindent\textbf{#1}\hfill{\small\color{graytext}#2}\par\vspace{-1pt}}
+\newcommand{\project}[2]{\vspace{3.5pt}\noindent\textbf{#1}\hfill{\small\color{graytext}#2}\par\vspace{-1pt}}
 
 \begin{document}
 \RaggedRight
@@ -94,7 +94,7 @@
 Ph.D. in Hydrology and Water Resources (in progress), School of Water Resources and Hydropower Engineering\\
 Supervisor: Prof. Jiyun Song
 
-\vspace{2pt}
+\vspace{1pt}
 \textbf{Northwest A\&F University} \hfill 2020--2024\\
 B.Eng. in Hydrology and Water Resources Engineering\\
 Supervisor: Prof. Yi Li
@@ -121,7 +121,13 @@ Supervisor: Prof. Yi Li
     \item \textbf{Zhang Q}, Li Y*, Hu Q, Yao N, Song X, Liu F, Pulatov B, Meng Q, Feng P. (2022). Impacts of Different Socioeconomic Development Levels on Extremely Wet/Dry Events in Mainland China. \textit{Water}, 14(23), 3950. \pubdoi{10.3390/w14233950}
 \end{enumerate}
 
-\vspace{7pt}
+\vspace{3pt}
+\noindent\textbf{Editorial}
+\begin{enumerate}[resume]
+    \item Xia J, Song J, \textbf{Zhang Q}. (2026). Beyond city boundaries: Coupled city--basin simulators for future water security and sustainable development. \textit{Geography and Sustainability}, 7(6), 100568.\\ \pubdoi{10.1016/j.geosus.2026.100568}
+\end{enumerate}
+
+\vspace{3pt}
 \noindent\textbf{Manuscripts Under Review}
 \begin{enumerate}[resume]
     \item \textbf{Zhang Q}, Song J*, Li Y, Gao Z, Xia J, Zhou Y. Heatwave risk reshaped by urban expansion--clustering nexus. \textit{Science Advances}. Under review.
@@ -150,7 +156,7 @@ Supervisor: Prof. Yi Li
 
 \project{UrbanNowCast: High-Resolution Urban Weather Nowcasting}{}
 \begin{itemize}
-    \item Builds a station-to-grid nowcasting framework that fuses multi-source weather observations with physics-derived spatial context and graph-based learning to produce rapid, high-resolution citywide predictions for urban heat and weather early warning.
+    \item Builds a station-to-grid nowcasting framework that fuses multi-source observations with physics-derived context and graph learning for rapid, high-resolution citywide heat and weather prediction.
 \end{itemize}
 
 \newpage

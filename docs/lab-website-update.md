@@ -1,6 +1,6 @@
 # Healthy Cities Laboratory Website Update — Qingfeng Zhang
 
-Prepared: 2026-11-28
+Prepared: 2026-12-07
 Status: text and assets ready; the lab website has **not** been modified from this repository.
 
 ## Target pages
@@ -20,6 +20,8 @@ Qingfeng Zhang is a Ph.D. candidate in Hydrology and Water Resources at the Scho
 
 His current research includes three first-author manuscripts under review at *Science Advances*, *Sustainable Cities and Society*, and *Building and Environment*, with the *Science Advances* manuscript currently in its second round of review.
 
+He also co-authored an editorial in *Geography and Sustainability* (2026): Xia J, Song J, Zhang Q. "Beyond city boundaries: Coupled city–basin simulators for future water security and sustainable development." *Geography and Sustainability*, 7(6), 100568. <https://doi.org/10.1016/j.geosus.2026.100568>
+
 Personal academic website: <https://stephenzqf.github.io/qingfengzhang/>
 ORCID: <https://orcid.org/0009-0001-1759-6678>
 ResearchGate: <https://www.researchgate.net/profile/Qingfeng-Zhang-10>
@@ -30,7 +32,7 @@ Replace the remote asset with the current build:
 
 - Local file: `CV/current/Qingfeng_Zhang_CV.pdf`
 - Remote path: `website-assets/members/qingfengzhang/cv.pdf`
-- SHA-256: `A82BC56176814EA6FF9FD6DD8B22C056B8C87E6D9061E04FEB10B87821810128`
+- SHA-256: `B1B3D2D2DD5BB21108A39523A706C6442D9D0F2FD719C577B03F9C96C670145D`
 - Pages: 2 (A4)
 
 ## Wording rules

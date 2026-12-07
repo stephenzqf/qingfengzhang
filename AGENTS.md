@@ -19,7 +19,8 @@ cv-master/
 │       ├── 2026-01-01/                     # 260101 DOCX
 │       ├── 2026-06-08/                     # 260608 tex/pdf/docx
 │       ├── 2026-11-28_preacademic/         # 261128 tex/pdf/docx
-│       └── 2026-11-28_academic/            # 261128_Academic tex/pdf/docx
+│       ├── 2026-11-28_academic/            # 261128_Academic tex/pdf/docx
+│       └── 2026-11-28_final/               # 261128_final tex/pdf/docx (published 3e6703f)
 ├── Figure/                                 # Source portrait image
 ├── docs/
 │   ├── lab-website-update.md               # Text + CV handoff for the lab website
@@ -53,6 +54,7 @@ Archived versions keep the pattern `cv-Zhang Qingfeng_YYMMDD.ext` under `CV/arch
 - `2026-06-08` = 260608 tex/pdf/docx
 - `2026-11-28_preacademic` = 261128 tex/pdf/docx
 - `2026-11-28_academic` = 261128_Academic tex/pdf/docx
+- `2026-11-28_final` = 261128_final tex/pdf/docx (state published in commit `3e6703f`)
 
 When updating the CV: edit `CV/latex/cv.tex`, recompile twice with XeLaTeX, regenerate the DOCX, then copy the PDF to `CV/current/` and `Website/cv.pdf`. Archive the previous current files before replacing them, and verify all three PDF copies share the same SHA-256.
 
@@ -127,9 +129,9 @@ The CV is organized into the following sections (in order):
 1. **Header** — Name, title line (Urban Hydroclimate & Scientific AI), affiliation, email/website/research-group links
 2. **Education** — Ph.D. in Hydrology and Water Resources at Wuhan University (2024–present, supervisor Prof. Jiyun Song), B.Eng. at Northwest A&F University (2020–2024, supervisor Prof. Yi Li)
 3. **Research Interests** — 4 items (urban hydroclimate and heat extremes; urban climate modeling and NWP; physics-informed ML and scientific AI; climate adaptation)
-4. **Publications** — 2 peer-reviewed (Building and Environment 2026; Water 2022) + 3 under review (Science Advances; Sustainable Cities and Society; Building and Environment)
+4. **Publications** — 2 peer-reviewed articles (Building and Environment 2026; Water 2022) + 1 editorial (Geography and Sustainability 2026) + 3 under review (Science Advances; Sustainable Cities and Society; Building and Environment)
 5. **Doctoral Research** — 3 subprojects (urban expansion and heatwaves; HyperClim-Former; UrbanNowCast)
-6. **Selected Conference Presentations** — 7 selected in CV; complete list of 11 on the website
+6. **Selected Conference Contributions** — 8 selected in CV; complete list of 11 on the website
 7. **Honors & Awards** — 8 selected in CV; complete list of 12 on the website
 8. **Technical Skills** — 5 categories (numerical modeling and HPC; scientific AI; scientific programming; geospatial data; languages)
 9. **Additional Research Experience** — 2 undergraduate projects (Yellow River Basin; robot vision)
